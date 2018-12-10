@@ -1,1 +1,1 @@
-
+1) Package com.weatherforecast.api.endpoints.WethrFrcstCntrl.java : The flow starts from this class. This is a restcontroller class whose responsibility is to exposes the restfull endpoints /data and houses the method which calls the business service to fetch the weather data metrics from the backend 3rd party system. The method retrieves the city and country code field from the get request and thus passes it to the business service for the data retrieval. 
